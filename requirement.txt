@@ -1,0 +1,8 @@
+langchain
+langchain_community
+langchain-core
+chromadb
+langchain-groq
+RecursiveCharacterTextSplitter
+youtube-transcript-api
+python-dotenv
